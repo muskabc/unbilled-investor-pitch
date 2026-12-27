@@ -33,7 +33,7 @@ def check_text(text):
 
 def candidate_dirs():
     seen = []
-    for raw in (os.environ.get("MAKEFUN_OUTPUT_DIR"), "/output", "output"):
+    for raw in (os.environ.get("MAKEFUN_OUTPUT_DIR"), "/output"):
         if raw and raw not in seen:
             seen.append(raw)
             yield Path(raw)

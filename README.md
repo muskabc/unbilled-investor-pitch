@@ -12,7 +12,7 @@ Unbilled: a nightly audit matching a tradesperson's supplier receipts to job inv
 python3 main.py
 ```
 
-Writes `entry.txt` (920 characters) to `$MAKEFUN_OUTPUT_DIR`, `/output`, or `./output`.
+Writes `entry.txt` (920 characters) to `$MAKEFUN_OUTPUT_DIR`, or `/output`.
 
 ---
 
